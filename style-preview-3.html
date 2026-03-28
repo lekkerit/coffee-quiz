@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Style 3 — Bold & Dramatic</title>
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;900&family=Inter:wght@400;500&display=swap');
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body {
+    font-family: 'Inter', sans-serif;
+    background: #0a0a0a;
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+  }
+  .card {
+    background: #111;
+    border-radius: 8px;
+    padding: 56px;
+    max-width: 560px;
+    width: 100%;
+    border: 1px solid #222;
+  }
+  .badge {
+    color: #c8a96e;
+    font-size: 11px;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    margin-bottom: 32px;
+    display: block;
+  }
+  .progress {
+    display: flex;
+    gap: 6px;
+    margin-bottom: 40px;
+  }
+  .dot {
+    height: 3px;
+    flex: 1;
+    border-radius: 999px;
+    background: #222;
+  }
+  .dot.done { background: #c8a96e; }
+  .dot.active { background: #fff; }
+  h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: 30px;
+    font-weight: 700;
+    color: #fff;
+    line-height: 1.3;
+    margin-bottom: 40px;
+  }
+  .options { display: flex; flex-direction: column; gap: 12px; }
+  .option {
+    border: 1px solid #222;
+    border-radius: 6px;
+    padding: 18px 22px;
+    cursor: pointer;
+    font-size: 15px;
+    color: #888;
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    transition: all 0.2s;
+  }
+  .option:hover { border-color: #c8a96e; color: #fff; }
+  .option.selected { border-color: #c8a96e; color: #fff; background: rgba(200,169,110,0.08); }
+  .num {
+    font-size: 11px;
+    color: #c8a96e;
+    font-weight: 500;
+    letter-spacing: 1px;
+    min-width: 20px;
+  }
+</style>
+</head>
+<body>
+<div class="card">
+  <span class="badge">☕ Style 3 — Bold & Dramatic</span>
+  <div class="progress">
+    <div class="dot done"></div>
+    <div class="dot active"></div>
+    <div class="dot"></div>
+    <div class="dot"></div>
+    <div class="dot"></div>
+    <div class="dot"></div>
+  </div>
+  <h1>It's Sunday morning. What are you doing?</h1>
+  <div class="options">
+    <div class="option selected"><span class="num">A</span> Hiking before most people wake up</div>
+    <div class="option"><span class="num">B</span> Brunch with friends, the more the merrier</div>
+    <div class="option"><span class="num">C</span> Yoga and a green smoothie</div>
+    <div class="option"><span class="num">D</span> Ticking off errands so the week runs smoothly</div>
+  </div>
+</div>
+</body>
+</html>

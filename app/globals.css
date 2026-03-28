@@ -1,0 +1,27 @@
+@import url('https://fonts.googleapis.com/css2?family=Lora:wght@400;600;700&family=Inter:wght@400;500&display=swap');
+@import "tailwindcss";
+
+:root {
+  --warm-brown: #3d2b1f;
+  --sienna: #c8956c;
+  --cream: #fffaf6;
+  --border: #f0e4d4;
+  --muted: #7a5c4a;
+  --bg-start: #f5e6d3;
+  --bg-end: #ede0d4;
+}
+
+@theme inline {
+  --color-cream: var(--cream);
+  --color-sienna: var(--sienna);
+  --color-warm-brown: var(--warm-brown);
+  --color-muted: var(--muted);
+  --font-sans: 'Inter', sans-serif;
+  --font-serif: 'Lora', serif;
+}
+
+body {
+  font-family: 'Inter', sans-serif;
+  background: linear-gradient(160deg, var(--bg-start) 0%, var(--bg-end) 100%);
+  min-height: 100vh;
+}

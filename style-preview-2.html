@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Style 2 — Minimal & Clean</title>
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&display=swap');
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body {
+    font-family: 'Inter', sans-serif;
+    background: #fafafa;
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+  }
+  .card {
+    background: white;
+    border-radius: 4px;
+    padding: 64px;
+    max-width: 560px;
+    width: 100%;
+    border: 1px solid #e8e8e8;
+  }
+  .meta {
+    font-size: 12px;
+    color: #999;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    margin-bottom: 48px;
+  }
+  .progress-bar {
+    width: 100%;
+    height: 2px;
+    background: #f0f0f0;
+    margin-bottom: 8px;
+    border-radius: 999px;
+    overflow: hidden;
+  }
+  .progress-fill { width: 33%; height: 100%; background: #111; }
+  h1 {
+    font-size: 24px;
+    font-weight: 400;
+    color: #111;
+    line-height: 1.5;
+    margin-bottom: 40px;
+    letter-spacing: -0.3px;
+  }
+  .options { display: flex; flex-direction: column; gap: 2px; }
+  .option {
+    padding: 18px 0;
+    cursor: pointer;
+    font-size: 15px;
+    font-weight: 400;
+    color: #666;
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    border-bottom: 1px solid #f0f0f0;
+    transition: color 0.15s;
+  }
+  .option:hover { color: #111; }
+  .option.selected { color: #111; }
+  .option.selected .indicator { background: #111; border-color: #111; }
+  .indicator {
+    width: 18px;
+    height: 18px;
+    border: 1.5px solid #ddd;
+    border-radius: 50%;
+    flex-shrink: 0;
+    transition: all 0.15s;
+  }
+  .badge {
+    display: inline-block;
+    background: #f0f0f0;
+    color: #666;
+    font-size: 11px;
+    padding: 4px 12px;
+    border-radius: 2px;
+    margin-bottom: 24px;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+  }
+</style>
+</head>
+<body>
+<div class="card">
+  <div class="badge">Style 2 — Minimal & Clean</div>
+  <div class="progress-bar"><div class="progress-fill"></div></div>
+  <div class="meta">Question 2 of 6</div>
+  <h1>It's Sunday morning. What are you doing?</h1>
+  <div class="options">
+    <div class="option selected"><div class="indicator"></div> Hiking before most people wake up</div>
+    <div class="option"><div class="indicator"></div> Brunch with friends, the more the merrier</div>
+    <div class="option"><div class="indicator"></div> Yoga and a green smoothie</div>
+    <div class="option"><div class="indicator"></div> Ticking off errands so the week runs smoothly</div>
+  </div>
+</div>
+</body>
+</html>

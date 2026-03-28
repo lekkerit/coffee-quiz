@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Style 4 — Warm & Cozy</title>
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Lora:wght@400;600;700&family=Inter:wght@400;500&display=swap');
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body {
+    font-family: 'Inter', sans-serif;
+    background: linear-gradient(160deg, #f5e6d3 0%, #ede0d4 100%);
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+  }
+  .card {
+    background: #fffaf6;
+    border-radius: 20px;
+    padding: 52px;
+    max-width: 560px;
+    width: 100%;
+    box-shadow: 0 8px 40px rgba(139,90,43,0.1);
+    border: 1px solid #f0e4d4;
+  }
+  .badge {
+    color: #a0522d;
+    font-size: 12px;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    margin-bottom: 28px;
+    display: block;
+    font-weight: 500;
+  }
+  .progress {
+    display: flex;
+    gap: 8px;
+    margin-bottom: 36px;
+    align-items: center;
+  }
+  .bean {
+    font-size: 16px;
+    opacity: 0.3;
+  }
+  .bean.done { opacity: 1; }
+  .bean.active { opacity: 1; font-size: 20px; }
+  h1 {
+    font-family: 'Lora', serif;
+    font-size: 26px;
+    font-weight: 600;
+    color: #3d2b1f;
+    line-height: 1.4;
+    margin-bottom: 36px;
+  }
+  .options { display: flex; flex-direction: column; gap: 12px; }
+  .option {
+    border: 2px solid #f0e4d4;
+    border-radius: 14px;
+    padding: 16px 20px;
+    cursor: pointer;
+    font-size: 15px;
+    color: #7a5c4a;
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    transition: all 0.2s;
+    background: white;
+  }
+  .option:hover { border-color: #c8956c; color: #3d2b1f; background: #fffaf6; }
+  .option.selected { border-color: #c8956c; color: #3d2b1f; background: #fff8f3; }
+  .icon { font-size: 22px; }
+</style>
+</head>
+<body>
+<div class="card">
+  <span class="badge">☕ Style 4 — Warm & Cozy</span>
+  <div class="progress">
+    <span class="bean done">☕</span>
+    <span class="bean active">☕</span>
+    <span class="bean">☕</span>
+    <span class="bean">☕</span>
+    <span class="bean">☕</span>
+    <span class="bean">☕</span>
+  </div>
+  <h1>It's Sunday morning. What are you doing?</h1>
+  <div class="options">
+    <div class="option selected"><span class="icon">🏔️</span> Hiking before most people wake up</div>
+    <div class="option"><span class="icon">🥐</span> Brunch with friends, the more the merrier</div>
+    <div class="option"><span class="icon">🧘</span> Yoga and a green smoothie</div>
+    <div class="option"><span class="icon">📋</span> Ticking off errands so the week runs smoothly</div>
+  </div>
+</div>
+</body>
+</html>
